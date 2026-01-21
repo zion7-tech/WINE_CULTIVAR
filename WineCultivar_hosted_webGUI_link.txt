@@ -1,0 +1,6 @@
+Name: ADEGOKE SIJUADE ZION
+Matric Number: 22CG031806
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Joblib
+Live URL of the hosted application: https://wine-cultivator.onrender.com/
+GitHub repository link: https://github.com/zion7-tech/WINE_CULTIVAR
